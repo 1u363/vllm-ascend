@@ -1,0 +1,25 @@
+vllm_ascend/ops/triton/kda/kda.py
+  s_a772a6619115ff::t_bd1f4ff4e08fe8 271-273,486-487,490,496-500,504-505,522,542,553,570,594,600
+  s_a772a6619115ff::t_038cb28a997d28 479-485,488-489,491-495
+  s_a772a6619115ff::t_14cf68f216567d 501-503
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_kimi_kda_fused_norm_gate.py
+  s_a772a6619115ff::t_5fb01d7b158e65 316-358
+vllm_ascend/ops/triton/docs/kda_gated_rms_norm.md
+  s_a772a6619115ff::t_584e2c647d36d9 1-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "2bf147c37b0867be1b7352defefbbb780369c9bb",
+  "prompts": {},
+  "sessions": {
+    "s_a772a6619115ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed8-41e0-74d0-971a-33374866fb54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
