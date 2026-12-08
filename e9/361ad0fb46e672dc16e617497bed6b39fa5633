@@ -1,0 +1,19 @@
+tests/ut/models/test_kimi_k3_pp_sp.py
+  s_a772a6619115ff::t_ddfd3d9352ce50 198-201,247,383
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "e9361ad0fb46e672dc16e617497bed6b39fa5633",
+  "prompts": {},
+  "sessions": {
+    "s_a772a6619115ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed8-41e0-74d0-971a-33374866fb54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
