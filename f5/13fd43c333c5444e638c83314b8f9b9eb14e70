@@ -1,0 +1,19 @@
+vllm_ascend/ops/triton/kda/kda.py
+  s_a772a6619115ff::t_b6edc57fd3fe86 271-274,515,526-533,573,579
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "f513fd43c333c5444e638c83314b8f9b9eb14e70",
+  "prompts": {},
+  "sessions": {
+    "s_a772a6619115ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed8-41e0-74d0-971a-33374866fb54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
