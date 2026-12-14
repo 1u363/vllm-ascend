@@ -1,0 +1,21 @@
+docs/source/tutorials/models/Kimi-K3.md
+  s_17d465a8885087::t_042411a2931a7f 3,15-16,170,1108,1519,2117
+docs/source/tutorials/features/pd_disaggregation_mooncake_multi_node.md
+  s_17d465a8885087::t_042411a2931a7f 1274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "9547068c6b151921153260d05fefcb1528c2d49b",
+  "prompts": {},
+  "sessions": {
+    "s_17d465a8885087": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27246-e112-75a0-acf3-3287cebec85a",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
