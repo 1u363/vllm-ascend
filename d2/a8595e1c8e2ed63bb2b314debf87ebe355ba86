@@ -1,0 +1,19 @@
+.github/workflows/configs/nightly_config.yaml
+  s_000abc8b64992e::t_440df5bbbeedb1 320
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "d2a8595e1c8e2ed63bb2b314debf87ebe355ba86",
+  "prompts": {},
+  "sessions": {
+    "s_000abc8b64992e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2170a-36b6-73a0-8531-6e543b1a669b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
