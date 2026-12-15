@@ -1,0 +1,23 @@
+vllm_ascend/models/kimi_k3/kimi_k3.py
+  s_a772a6619115ff::t_da0c99e5d50ba0 105,1006-1010
+tests/ut/models/test_kimi_k3_pp_sp.py
+  s_a772a6619115ff::t_3e98a899d1a20a 399
+  s_a772a6619115ff::t_da0c99e5d50ba0 243,403,405
+  s_a772a6619115ff::t_c6f5f101147dd6 370-398,400-402,404,406
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "b6808aa0300ccf5935d8e5559d87ba9d78c1ad75",
+  "prompts": {},
+  "sessions": {
+    "s_a772a6619115ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed8-41e0-74d0-971a-33374866fb54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}

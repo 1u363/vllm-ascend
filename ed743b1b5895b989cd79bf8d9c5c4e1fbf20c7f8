@@ -1,0 +1,34 @@
+vllm_ascend/ops/triton/pad_rows.py
+  s_a772a6619115ff::t_0144f1e9193041 1-24,26-38
+  s_a772a6619115ff::t_cb7d2fe75f496a 25
+vllm_ascend/ops/triton/README.md
+  s_a772a6619115ff::t_738c83b657d04f 153
+tests/ut/ops/test_fused_moe.py
+  s_a772a6619115ff::t_cb7d2fe75f496a 1926,1938,1941,1948,1955-1957,1962-1964,2296,2375-2379
+  s_a772a6619115ff::t_ae1d8ccc690c72 1845-1849
+  s_a772a6619115ff::t_b0194e0bd9c03d 1925,1960
+vllm_ascend/ops/fused_moe/shared_experts.py
+  s_a772a6619115ff::t_b0194e0bd9c03d 1446
+  s_a772a6619115ff::t_0144f1e9193041 50,903,1447-1451
+tests/e2e/nightly/single_node/ops/singlecard_ops/triton/test_pad_rows.py
+  s_a772a6619115ff::t_b0194e0bd9c03d 1-28,30-34
+  s_a772a6619115ff::t_738c83b657d04f 29
+vllm_ascend/ops/triton/docs/pad_rows.md
+  s_a772a6619115ff::t_b0194e0bd9c03d 1-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "ed743b1b5895b989cd79bf8d9c5c4e1fbf20c7f8",
+  "prompts": {},
+  "sessions": {
+    "s_a772a6619115ff": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23ed8-41e0-74d0-971a-33374866fb54",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
