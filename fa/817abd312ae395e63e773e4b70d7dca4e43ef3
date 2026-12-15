@@ -1,0 +1,21 @@
+.github/workflows/configs/nightly_config.yaml
+  s_000abc8b64992e::t_440df5bbbeedb1 320
+tests/SIT/cases/models/configs/Kimi/Kimi-K3_1-W4A8-E256-A5-PD-Accu-First100.yaml
+  s_000abc8b64992e::t_b12a7bd50877e3 108-109,169-170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "fa817abd312ae395e63e773e4b70d7dca4e43ef3",
+  "prompts": {},
+  "sessions": {
+    "s_000abc8b64992e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2170a-36b6-73a0-8531-6e543b1a669b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    }
+  }
+}
