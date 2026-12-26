@@ -1,0 +1,19 @@
+tests/SIT/cases/models/configs/Kimi/Kimi-K3_1-W4A8-E256-A5-PD-Accu-First100.yaml
+  s_8b8414688d10f0::t_2779d297700492 198
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "2eb40a90ea845c6a2bcc156b3b8a3722fcdd6997",
+  "prompts": {},
+  "sessions": {
+    "s_8b8414688d10f0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed91-9c6b-7e03-8e83-6945f7efced4",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
