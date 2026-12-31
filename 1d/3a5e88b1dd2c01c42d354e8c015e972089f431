@@ -1,0 +1,21 @@
+.github/workflows/configs/nightly_config.yaml
+  s_b559fc6cf465bd::t_4a6eb5a4c14084 261-264
+tests/SIT/cases/models/configs/Kimi/Kimi-K3.1-Pro-W4A8-E256-A5-1P1D-PureD-Perf.yaml
+  s_b559fc6cf465bd::t_98eaf0e631b284 1-381
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "1d3a5e88b1dd2c01c42d354e8c015e972089f431",
+  "prompts": {},
+  "sessions": {
+    "s_b559fc6cf465bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1fcc9-f58d-73b2-8a61-5e238941eabc",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "g30086705 <g30086705@huawei.com>"
+    }
+  }
+}
